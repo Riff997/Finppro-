@@ -1,0 +1,29 @@
+#header-bg.red-mode { 
+    background-color: #7f1d1d !important; 
+}
+#header-bg.red-mode h1, 
+#header-bg.red-mode nav a { 
+    color: white !important; 
+}
+
+#header-bg.blue-mode { 
+    background-color: #0c4a6e !important; 
+}
+#header-bg.blue-mode h1, 
+#header-bg.blue-mode nav a { 
+    color: white !important; 
+}
+
+.card-project.active-red {
+    border: 3px solid #ef4444 !important;
+    background-color: #fef2f2 !important;
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.8);
+    transform: scale(1.02);
+}
+
+.card-project.active-blue {
+    border: 3px solid #3b82f6 !important;
+    background-color: #eff6ff !important;
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.8);
+    transform: scale(1.02);
+}
